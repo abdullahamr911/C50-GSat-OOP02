@@ -11,6 +11,22 @@
             //b) Why are classes more suitable than structs for large applications?
             //because they support inheritance and polymorphism, which allows for code reuse and flexibility, classes can have constructors which can help manage resources and memory more effectively. Structs are better suited for small, lightweight data structures that do not require the overhead of a class.
             #endregion
+
+            #region question2
+
+            //a) Which class is the parent class?
+            //shipment
+
+            //b) Which class is the child class?
+            //ExpressShipment
+
+            //c) What members are inherited by ExpressShipment?
+            //ExpressShipment inherits the TrackingCode property
+
+            //d) Why is inheritance better than duplicating the same code in multiple classes?
+            //Inheritance allows for code reuse and reduces duplication, making the code easier to maintain and modify
+
+            #endregion
         }
     }
 }
